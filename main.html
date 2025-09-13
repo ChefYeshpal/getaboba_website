@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Eyy, welcome to my website dudes</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="intro">Well hello there my dearest visitor...</div>
+        <img src="profile.png" alt="profile picture" class="profile-pic">
+        <div class="bleh">bleh</div>
+        <div class="about">
+            Wanna know about me? <br />
+            well, I'm just a normal student. Nothing more, working in different projects. <br />
+            But wanna follow me on my socials? <br />
+            Actually wait... I'll only share my <a href="https://github.com/chefyeshpal" target="_blank">GitHub</a> and link,<br />
+            and maybe my <a href="https://chefyeshpal.github.io" target="_blank">own personal website.</a>" <br />
+            That'll give you where all my accounts are :p <br />
+            But anyways, I wont bore you much... or will I? <br />
+        </div>
+
+        <div id="secret-message">Right click maybe?</div>
+        <script>
+            // easter egg: toggle message visibility on right click
+            document.addEventListener('contextmenu', function(event) {
+                event.preventDefault();
+                const body = document.body;
+                const current = body.getAttribute('data-secret');
+                body.setAttribute('data-secret', current === 'true' ? 'false' : 'true');
+            });
+        </script>
+    </body>
+</html>
